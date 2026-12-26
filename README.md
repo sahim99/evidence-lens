@@ -4,8 +4,10 @@ A responsive financial-search benchmarking interaction demo. No private OpenFinS
 
 ## Live demo
 
-- [Current verified GitHub Pages demo](https://sahim99.github.io/evidence-lens/)
-- [Vercel deployment target](https://evidence-lens-openfinsearch.vercel.app/) — connected to this repository on 26 December; verify the latest deployment before comparing.
+- [Live Vercel deployment](https://evidence-lens-openfinsearch.vercel.app/)
+- [GitHub Pages mirror](https://sahim99.github.io/evidence-lens/)
+
+Both public deployments were verified on 26 December 2026, including the 40-question rank reversal and coverage map. The production Vercel build is connected to this repository.
 
 ## Open
 Run `python3 -m http.server 8072` from this directory and visit http://localhost:8072, or deploy the four site files (`index.html`, `styles.css`, `model.js`, `app.js`) to a static HTTPS host. No account, external dependencies, backend or API calls.
