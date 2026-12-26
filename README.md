@@ -26,4 +26,4 @@ Browser test uses Playwright and Chromium available locally; it runs a temporary
 
 ## Observed QA – 26 December 2026
 
-Desktop (1440×1000) and mobile (390×844) browser tests passed on Chromium: the available/shared ranking reversal and exact 40 shared questions, question-map details, delay and metric switches, SEC no-overlap abstention, URL reload, historical filters, search, sort and reset. No browser exceptions, outbound requests, or viewport overflow were observed. This is independent AI-assisted concept code, not official OpenFinSearch data or a claim of superior benchmark results.
+Desktop (1440×1000) and mobile (390×844) browser tests passed on Chromium: the available/shared ranking reversal and exact 40 shared questions, map details, delay and metric switches, SEC no-overlap abstention, URL reload, historical filters, search, sort and reset. No browser exceptions, outbound requests, or viewport overflow were observed. This is independent AI-assisted concept code, not official OpenFinSearch data or a claim of superior benchmark results.
